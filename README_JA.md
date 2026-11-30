@@ -179,6 +179,7 @@ Git リポジトリからインストールする場合は、commit を固定し
 | [Orbis](https://github.com/icodesign/orbis) | モバイル遠隔操作 · Beta | DSH プラグインによりデバイスのペアリング、エンドツーエンド暗号化転送、複数デバイスのリアルタイム更新を実現 |
 | [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) | Web UI コレクション | タスクボード、Git Graph、モバイル UI、スキン、ペット、実行統計などのコンポーネントを収録 |
 | [dsh-web](https://github.com/Tom6814/dsh-web) | Docker Web · 初期段階 | Docker で完全な Web UI、ワークスペース、プラグインマーケットを展開。開発は急速に進んでおり、設定と Session を永続化するにはデータボリュームのマウントが必要 |
+| [DSH for Android](https://github.com/bekov001/dsh-android) | Android クライアント · 初期段階 | Kotlin + Jetpack Compose 製のネイティブ Android リモートクライアント（WebView 不使用、2.5 MB APK、MIT）。セッションをチャットとしてピン留め可能、WebSocket mux によるリアルタイムストリーミング、Android Keystore 暗号化ペアリング、デモモード内蔵（`@linxin666/dsh-remote-web-ui` 経由でペアリング、承認カードは未実装） |
 
 > 掲載されていることは、署名済み、公証済み、自己完結型、本番利用可能であることを意味しません。各プロジェクトの README と Releases で最新状況を確認してください。
 
