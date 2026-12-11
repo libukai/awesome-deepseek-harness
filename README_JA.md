@@ -242,6 +242,7 @@ Git リポジトリからインストールする場合は、commit を固定し
 - [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize)：会話ストリーム内にサンドボックス化されたインタラクティブ HTML カードを生成。
 - [dsh-notification](https://github.com/omdsh-dev/dsh-notification)：タスク結果とキーワードに応じて設定できるデスクトップ通知。
 - [dsh-locale-ja](https://github.com/fang2hou/dsh-locale-ja)：29 Namespace、721 件の UI 文字列と System 日本語 Font により DSH Web を日本語化する。MIT、npm / Release `0.4.3`、Node.js 22+、`@deepseek-ai/dsh-client-locale ^0.1.1-rc.2` 固定で、Repository Test、Dictionary Drift Check、毎日の DSH `next` E2E は成功している。Client Localization Module だけを Mount し、Host Route、Credential、外部 Service は追加しない。
+- [dsh-market-ru](https://github.com/Aeroflot2021/dsh-market-ru)：DSH Plugin Market のロシア語ローカライズ。プラグイン説明、カテゴリ、インストール済みプラグイン一覧、Web UI の言語を翻訳し、1.5 万語のオフライン辞書でカタログをカバーする。新しいプラグインはオンザフライで翻訳。MIT、`dsh plugin --profile web add github:Aeroflot2021/dsh-market-ru` で導入。
 - [dsh-share](https://github.com/hellodigua/dsh-share)：DSH の会話内容をワンクリックで生成・共有。
 
 ### サンドボックスと実行
