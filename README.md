@@ -242,6 +242,7 @@ dsh --profile web --dump-config
 - [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize)：在对话流中生成沙箱化的可交互 HTML 卡片。
 - [dsh-notification](https://github.com/omdsh-dev/dsh-notification)：按任务结果和关键词配置桌面通知。
 - [dsh-locale-ja](https://github.com/fang2hou/dsh-locale-ja)：为 DSH Web 增加日本语界面与系统日文字体，覆盖 29 个命名空间、721 条 UI 字符串；MIT、npm / Release `0.4.3`、Node.js 22+，Peer 依赖锁定 `@deepseek-ai/dsh-client-locale ^0.1.1-rc.2`，仓库测试、字典漂移检查和每日 `next` DSH E2E 均通过。插件只挂载客户端本地化模块，不新增 Host 路由、凭据或外部服务。
+- [dsh-market-ru](https://github.com/Aeroflot2021/dsh-market-ru)：DSH 插件市场俄语本地化，翻译插件描述、分类、已安装插件列表与 Web 界面语言；内置 1.5 万条离线词典覆盖目录，新插件可按需即时翻译。MIT，可通过 `dsh plugin --profile web add github:Aeroflot2021/dsh-market-ru` 安装。
 - [dsh-share](https://github.com/hellodigua/dsh-share)：一键生成并分享 DSH 对话内容。
 
 ### 沙箱与执行
