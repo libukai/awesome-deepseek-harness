@@ -237,6 +237,7 @@ dsh --profile web --dump-config
 - [dsh-web-review](https://github.com/CanglongCl/dsh-web-review)：在 DSH 内预览网页、点选元素并提交选择器、可访问名称和修改意图，附真实前端修改评测套件；当前仓库尚未声明许可证。
 - [dsh-mcp-apps](https://github.com/sugarforever/dsh-mcp-apps)：让 DSH Web 成为 MCP Apps Host，在带 CSP 和 Permission Policy 的沙箱 iframe 中渲染交互应用；MIT、`v0.1.1`，但项目仍新，标注为早期。
 - [dsh-genui](https://github.com/omdsh-dev/dsh-genui)：在回复中渲染图表、表单、Mermaid、3D 场景等交互组件，并将操作事件送回模型；MIT，当前源码包版本 `0.9.1`、最新 GitHub Release 为 `v0.8.6`，以 Git 安装为主，Peer 依赖已覆盖 DSH rc.8 与 `0.1.1-rc.x`，并有 CI，仍标注为早期。
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore)：在对话里找互动作品，在侧边栏试玩小游戏、探索 3D 场景。支持「制作同款」的作品可生成带原作者署名和链接的提示词草稿。公开分发编译版，浏览需联网，查看公开作品无需登录。
 - [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)：集成文件、终端、Git、子 Agent 和第三方 Tab 的侧边栏工作台。
 - [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil)：在 DSH 中预览和编辑 OpenPencil 设计。
 - [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize)：在对话流中生成沙箱化的可交互 HTML 卡片。
