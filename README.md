@@ -223,6 +223,8 @@ dsh --profile web --dump-config
 - [dsh-tool-squeeze](https://github.com/w2829562572-dev/dsh-tool-squeeze)：为测试、Diff、JSON、目录树、日志、安装输出和 HTML 提供确定性、本地优先的工具结果压缩；MIT `v0.1.0`，固定兼容 DSH / `dsh-tools` `0.1.0-rc.8`，项目声明 21 项测试及可复现基准。与需源码构建并自行保留原文的 toolshrink 相比，它可直接安装 GitHub Bundle、无需额外模型或网络调用，并将完整原文交给官方 Spill Store；压缩仍有损，且项目为同日初发、无 CI 或独立使用证据，标注为早期。
 - [dsh-whale-report](https://github.com/SenmuuuuW/dsh-whale-report)：从会话事件日志生成日报、周报、月报、年报和自定义区间报告；MIT、Release / npm `0.6.1`、Node.js `^22.19 || >=24`，Peer 依赖要求 DSH `>=0.1.1-rc.2 <0.2.0`。`0.6.0` 加入首个严格白名单的 Apply & Verify 操作：仅在重复 Bash 超时证据与用户明确批准后，可将 `shell.timeoutMs` 从 60 秒调为 120 秒并验证、审计和安全回滚；不支持任意设置、任意命令、自动修复或自动回滚。当前 Release Commit 的 CI 通过，说明包含 393 项测试与真实包验收；`0.6.1` 修正历史计价生效日期、启动后新会话与恢复会话的统计，可实质改变历史 Token / 成本总额，但未改变 Apply & Verify 边界。项目仍新且已具备受控配置写入能力，故标注为早期。
 
+- [dsh-next-hint](https://github.com/xiaoshenming/dsh-next-hint)：回合结束后在空的输入框里以灰字给出下一句建议，单次辅助请求最多产出三条候选，文字流式浮出；按 Tab 把当前一条采纳进草稿（绝不自动发送）、Esc 收起、Alt+↑/↓ 切换候选，走官方 `conversation.input.placeholder` chain 槽（不直接画 DOM）。MIT、`v0.5.0`，要求 DSH >= `0.3.0-rc.1`，仅在 DSH `0.3.0-rc.4` 做过接缝扫描与隔离 web 宿主探测、未做真机 GUI 逐项验收；npm 未发布，仅 GitHub 源码安装，标注为早期。每轮结算会额外发一笔模型请求（走用户自己的模型路由），失败时静默无建议。
+
 ### 浏览器、视觉与界面
 
 - [dsh-browser](https://github.com/Lum1104/dsh-browser)：Chrome 侧边栏扩展，让 DSH 直接操作当前浏览器页面。
