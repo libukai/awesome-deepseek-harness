@@ -279,6 +279,8 @@ dsh --profile web --dump-config
 - [Token Monitor](https://github.com/Javis603/token-monitor)：本地优先的跨平台桌面用量工具；当前 Release 为 `v0.47.0`，DSH 的 JSONL / Zstandard 会话读取与按回合 Token、Prompt、工具记录展示自 `v0.46.0` 加入。MIT，macOS 包已签名公证、Windows 包已签名，含 DSH 解析测试与持续集成；默认不向维护者发送遥测，可选多设备同步会向操作者指定的 Hub 发送汇总用量和账号 / 项目元数据，但不发送原始 Prompt、源码或凭据。
 - [dsh-wakatime](https://github.com/dingyi222666/dsh-wakatime)：把 DSH 文件操作、AI 代码行数和项目耗时上报到 WakaTime；MIT、npm `0.1.1`，有测试但项目仍新，标注为早期。需要 WakaTime API Key，会写入 `~/.wakatime/dsh-wakatime/` 并在缺少 CLI 时自动下载或更新 `wakatime-cli`。
 
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel)：为 DeepSeek Harness 提供多模型聚合 Provider（通过 `dsh.bundle.patch` -> `cordis.patch.yml` 注册 `bullmodel` 适配器与价格目录工具，支持用单一 OpenAI/Anthropic 兼容 API Key 调用 226+ 模型，兼容 `dsh >=0.2.0 <0.4.0`）。MIT、仅从 Git 源码安装（`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`），含 5 项本地单测；API 请求发往用户配置的 BullModel / 自定义 Base URL，标注为早期。
+
 ## 开发工具
 
 - [dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check)：检查 Manifest、Patch、构建陷阱和目录收录状态。

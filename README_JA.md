@@ -279,6 +279,8 @@ Git リポジトリからインストールする場合は、commit を固定し
 - [Token Monitor](https://github.com/Javis603/token-monitor)：Local-first の Cross-platform Desktop Usage Tool。現在の Release は `v0.47.0` で、`~/.dsh/sessions/` の JSONL / Zstandard Session 読み取りと DSH の Turn ごとの Token、Prompt、Tool Record 表示は `v0.46.0` で追加された。MIT で、macOS Build は署名・公証済み、Windows Build は署名済み。DSH Parser の Test と CI もある。既定で Maintainer Telemetry は送信せず、任意の Multi-device Sync は集計 Usage と Account / Project Metadata を Operator 指定 Hub へ送るが、生 Prompt、Source Code、Credential は送らない。
 - [dsh-wakatime](https://github.com/dingyi222666/dsh-wakatime)：DSH の File Activity、AI Line Change、Project Time を WakaTime へ送信。MIT、npm `0.1.1`。Test はあるが新しいため初期段階。WakaTime API Key が必要で、`~/.wakatime/dsh-wakatime/` に State を書き、CLI がなければ `wakatime-cli` を自動 Download / Update する。
 
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel)：DeepSeek Harness 向けマルチモデル API プロバイダー（`dsh.bundle.patch` -> `cordis.patch.yml` で `bullmodel` アダプターと価格取得ツールを登録し、1 つのキーで DeepSeek / GPT / Claude / Gemini など 226+ モデルを利用可能、`dsh >=0.2.0 <0.4.0` 対応）。MIT、Git インストール（`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`）、5 件の単体テスト付き。API リクエストは設定した BullModel エンドポイントへ送信され、初期段階。
+
 ## 開発ツール
 
 - [dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check)：Manifest、Patch、ビルド上の落とし穴、ディレクトリ掲載状況を検査。

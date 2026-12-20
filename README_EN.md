@@ -279,6 +279,8 @@ The following projects provide standalone user interfaces, distribution formats,
 - [Token Monitor](https://github.com/Javis603/token-monitor): a local-first cross-platform desktop usage tool; the current Release is `v0.47.0`, while DSH JSONL / Zstandard session reading and per-turn token, prompt, and tool-record views arrived in `v0.46.0`. It is MIT; macOS builds are signed and notarized, Windows builds are signed, and DSH parsers have tests and CI. It sends no maintainer telemetry by default; optional multi-device sync sends aggregate usage and account / project metadata to an operator-chosen hub, but not raw prompts, source code, or credentials.
 - [dsh-wakatime](https://github.com/dingyi222666/dsh-wakatime): reports DSH file activity, AI line changes, and project time to WakaTime; MIT and npm `0.1.1`, with tests but still new and marked Early. It requires a WakaTime API key, writes state under `~/.wakatime/dsh-wakatime/`, and automatically downloads or updates `wakatime-cli` when absent.
 
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel): multi-model API gateway provider for DeepSeek Harness (declares `dsh.bundle.patch` -> `cordis.patch.yml` to register the `bullmodel` adapter and live pricing tools across 226+ DeepSeek, GPT, Claude, and Gemini models via one key, targeting `dsh >=0.2.0 <0.4.0`). MIT, Git-source install (`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`), 5 unit tests; requests go to the configured BullModel endpoint, marked Early.
+
 ## Developer Tools
 
 - [dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check): checks Manifests, Patches, build traps, and directory inclusion status.
