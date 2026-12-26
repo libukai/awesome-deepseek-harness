@@ -243,6 +243,7 @@ dsh --profile web --dump-config
 - [dsh-notification](https://github.com/omdsh-dev/dsh-notification)：按任务结果和关键词配置桌面通知。
 - [dsh-locale-ja](https://github.com/fang2hou/dsh-locale-ja)：为 DSH Web 增加日本语界面与系统日文字体，覆盖 29 个命名空间、721 条 UI 字符串；MIT、npm / Release `0.4.3`、Node.js 22+，Peer 依赖锁定 `@deepseek-ai/dsh-client-locale ^0.1.1-rc.2`，仓库测试、字典漂移检查和每日 `next` DSH E2E 均通过。插件只挂载客户端本地化模块，不新增 Host 路由、凭据或外部服务。
 - [dsh-share](https://github.com/hellodigua/dsh-share)：一键生成并分享 DSH 对话内容。
+- [dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery)：在 DSH 右侧栏实时显示 Agent 产出的图片、文件与音视频，写盘即见，「今日产出」只保留本机当天交付的文件并按同一批合并；框选批注攒进反馈篮、由人审核后才发送，视频可截取当前帧存入当前对话，图片支持前后对比与 ComfyUI 可直接使用的 RGBA 遮罩导出（选区内 alpha=0、RGB 保留原图）。MIT、npm `1.7.4`，宿主为 DSH 桌面版 Web 界面，启动时自检四类根外来源指纹是否一致、不一致则标红指出缺失类别；全程本地、不自动发送任何内容。
 
 ### 沙箱与执行
 
